@@ -1,0 +1,16 @@
+{
+  "name": "monorepo-elite",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start:client-a": "npm --workspace apps/client-a run start",
+    "android:client-a": "npm --workspace apps/client-a run android",
+    "ios:client-a": "npm --workspace apps/client-a run ios",
+    "web:client-a": "npm --workspace apps/client-a run web",
+    "type-check": "npm -ws run type-check"
+  }
+}
+

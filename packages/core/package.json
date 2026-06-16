@@ -1,0 +1,19 @@
+{
+  "name": "@app/core",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.ts",
+  "types": "index.ts",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-safe-area-context": "*"
+  },
+  "dependencies": {
+    "@app/ui": "*"
+  },
+  "scripts": {
+    "type-check": "tsc -p tsconfig.json --noEmit"
+  }
+}
+
